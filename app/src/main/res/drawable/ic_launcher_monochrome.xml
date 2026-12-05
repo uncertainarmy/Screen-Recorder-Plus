@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera body -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M34,39 C30.69,39 28,41.69 28,45 L28,63 C28,66.31 30.69,69 34,69 L60,69 C63.31,69 66,66.31 66,63 L66,45 C66,41.69 63.31,39 60,39 Z M47,47 A7,7 0 1,1 46.99,47 Z" />
+    <!-- Camera lens cone -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M69,49 L79,43 C80.3,42.2 82,43.15 82,44.67 L82,63.33 C82,64.85 80.3,65.8 79,65 L69,59 Z" />
+</vector>

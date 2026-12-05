@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Screen Record+</string>
+    <string name="notification_channel_name">Screen Recording</string>
+    <string name="notification_channel_description">Shows ongoing screen recording status and controls</string>
+    <string name="notification_channel_minimal_name">Silent Recording Service</string>
+    <string name="notification_channel_minimal_description">Minimized background indicator while screen recording</string>
+</resources>
